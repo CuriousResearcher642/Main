@@ -1,0 +1,4 @@
+1. This is a 3 phase inverter model used for simulating power supplied to the grid
+2. The script - "parameter.m" is used to initialize all the variables required by the main model - "ThreePhase_VSI.slx"
+3. The main .slx model can be opened using MATLAB versions 2018b or higher although some blocks might have been depreciated in 2024 and newer versions. 
+4. Model can be simulated using the ode23t solver keeping the max time step as 1e-4 seconds. It is possible to verify the behaviour of the controllers by varying the Id_ref and Iq_ref signals (defined as constants for the purpose of simulation) 
