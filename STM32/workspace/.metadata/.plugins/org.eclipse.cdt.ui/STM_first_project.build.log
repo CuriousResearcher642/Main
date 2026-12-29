@@ -1,0 +1,10 @@
+17:41:26 **** Incremental Build of configuration Debug for project STM_first_project ****
+make -j14 all 
+arm-none-eabi-size  STM_first_project.elf 
+   text	   data	    bss	    dec	    hex	filename
+    448	      0	   1568	   2016	    7e0	STM_first_project.elf
+Finished building: default.size.stdout
+ 
+
+17:41:26 Build Finished. 0 errors, 0 warnings. (took 389ms)
+

@@ -1,0 +1,111 @@
+15:34:10 **** Build of configuration Debug for project STM_first_project ****
+make -j14 all 
+arm-none-eabi-gcc -mcpu=cortex-m0plus -g3 -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Startup/startup_stm32c031c6tx.d" -MT"Startup/startup_stm32c031c6tx.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Startup/startup_stm32c031c6tx.o" "../Startup/startup_stm32c031c6tx.s"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32C0 -DSTM32C031C6Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc "../Src/syscalls.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32C0 -DSTM32C031C6Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"Src/syscalls.d" -MT"Src/syscalls.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/syscalls.o"
+arm-none-eabi-gcc "../Src/sysmem.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32C0 -DSTM32C031C6Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"Src/sysmem.d" -MT"Src/sysmem.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/sysmem.o"
+arm-none-eabi-gcc -o "STM_first_project.elf" @"objects.list"   -mcpu=cortex-m0plus -T"D:\Main\STM32\workspace\STM_first_project\STM32C031C6TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="STM_first_project.map" -Wl,--gc-sections -static -z noexecstack --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: STM_first_project.elf
+ 
+arm-none-eabi-size  STM_first_project.elf 
+arm-none-eabi-objdump -h -S STM_first_project.elf  > "STM_first_project.list"
+   text	   data	    bss	    dec	    hex	filename
+    448	      0	   1568	   2016	    7e0	STM_first_project.elf
+Finished building: default.size.stdout
+ 
+Finished building: STM_first_project.list
+ 
+15:49:53 **** Incremental Build of configuration Debug for project STM_first_project ****
+make -j14 all 
+arm-none-eabi-size  STM_first_project.elf 
+   text	   data	    bss	    dec	    hex	filename
+    448	      0	   1568	   2016	    7e0	STM_first_project.elf
+Finished building: default.size.stdout
+ 
+15:53:03 **** Incremental Build of configuration Debug for project STM_first_project ****
+make -j14 all 
+arm-none-eabi-size  STM_first_project.elf 
+   text	   data	    bss	    dec	    hex	filename
+    448	      0	   1568	   2016	    7e0	STM_first_project.elf
+Finished building: default.size.stdout
+ 
+15:55:22 **** Incremental Build of configuration Debug for project STM_first_project ****
+make -j14 all 
+arm-none-eabi-size  STM_first_project.elf 
+   text	   data	    bss	    dec	    hex	filename
+    448	      0	   1568	   2016	    7e0	STM_first_project.elf
+Finished building: default.size.stdout
+ 
+15:57:58 **** Incremental Build of configuration Debug for project STM_first_project ****
+make -j14 all 
+arm-none-eabi-size  STM_first_project.elf 
+   text	   data	    bss	    dec	    hex	filename
+    448	      0	   1568	   2016	    7e0	STM_first_project.elf
+Finished building: default.size.stdout
+ 
+17:32:24 **** Incremental Build of configuration Debug for project STM_first_project ****
+make -j14 all 
+arm-none-eabi-size  STM_first_project.elf 
+   text	   data	    bss	    dec	    hex	filename
+    448	      0	   1568	   2016	    7e0	STM_first_project.elf
+Finished building: default.size.stdout
+ 
+17:32:47 **** Incremental Build of configuration Debug for project STM_first_project ****
+make -j14 all 
+arm-none-eabi-size  STM_first_project.elf 
+   text	   data	    bss	    dec	    hex	filename
+    448	      0	   1568	   2016	    7e0	STM_first_project.elf
+Finished building: default.size.stdout
+ 
+17:33:07 **** Incremental Build of configuration Debug for project STM_first_project ****
+make -j14 all 
+arm-none-eabi-size  STM_first_project.elf 
+   text	   data	    bss	    dec	    hex	filename
+    448	      0	   1568	   2016	    7e0	STM_first_project.elf
+Finished building: default.size.stdout
+ 
+17:33:15 **** Incremental Build of configuration Debug for project STM_first_project ****
+make -j14 all 
+arm-none-eabi-size  STM_first_project.elf 
+   text	   data	    bss	    dec	    hex	filename
+    448	      0	   1568	   2016	    7e0	STM_first_project.elf
+Finished building: default.size.stdout
+ 
+17:36:01 **** Incremental Build of configuration Debug for project STM_first_project ****
+make -j14 all 
+arm-none-eabi-size  STM_first_project.elf 
+   text	   data	    bss	    dec	    hex	filename
+    448	      0	   1568	   2016	    7e0	STM_first_project.elf
+Finished building: default.size.stdout
+ 
+17:41:26 **** Incremental Build of configuration Debug for project STM_first_project ****
+make -j14 all 
+arm-none-eabi-size  STM_first_project.elf 
+   text	   data	    bss	    dec	    hex	filename
+    448	      0	   1568	   2016	    7e0	STM_first_project.elf
+Finished building: default.size.stdout
+ 
+17:41:26 **** Build of configuration Debug for project STM_second_project ****
+make -j14 all 
+arm-none-eabi-gcc -mcpu=cortex-m0plus -g3 -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Startup/startup_stm32c031c6tx.d" -MT"Startup/startup_stm32c031c6tx.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Startup/startup_stm32c031c6tx.o" "../Startup/startup_stm32c031c6tx.s"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32C0 -DSTM32C031C6Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc "../Src/syscalls.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32C0 -DSTM32C031C6Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"Src/syscalls.d" -MT"Src/syscalls.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/syscalls.o"
+arm-none-eabi-gcc "../Src/sysmem.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32C0 -DSTM32C031C6Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"Src/sysmem.d" -MT"Src/sysmem.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/sysmem.o"
+arm-none-eabi-gcc -o "STM_second_project.elf" @"objects.list"   -mcpu=cortex-m0plus -T"D:\Main\STM32\workspace\STM_second_project\STM32C031C6TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="STM_second_project.map" -Wl,--gc-sections -static -z noexecstack --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: STM_second_project.elf
+ 
+arm-none-eabi-size  STM_second_project.elf 
+arm-none-eabi-objdump -h -S STM_second_project.elf  > "STM_second_project.list"
+   text	   data	    bss	    dec	    hex	filename
+    468	      0	   1568	   2036	    7f4	STM_second_project.elf
+Finished building: default.size.stdout
+ 
+Finished building: STM_second_project.list
+ 
+17:41:41 **** Incremental Build of configuration Debug for project STM_second_project ****
+make -j14 all 
+arm-none-eabi-size  STM_second_project.elf 
+   text	   data	    bss	    dec	    hex	filename
+    468	      0	   1568	   2036	    7f4	STM_second_project.elf
+Finished building: default.size.stdout
+ 
